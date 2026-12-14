@@ -1,4 +1,4 @@
-﻿"""Reproduce the existing gravity preprocessing for subject3, on pinned raw data."""
+"""Reproduce the existing gravity preprocessing for subject3, on pinned raw data."""
 import hashlib
 import importlib.util
 import io
@@ -14,7 +14,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(__file__).resolve().parent
 SOURCE_COMMIT = 'b041d2506fe339dd12f44ab29428e3e4d56bed6d'
-LABELS = {'아프다', '교통사고'}
+LABELS = {'아프다'}
 CODE = ROOT / 'preprocessing' / 'sign_gravity_model.py'
 spec = importlib.util.spec_from_file_location('sign_gravity_model', CODE)
 model = importlib.util.module_from_spec(spec)
