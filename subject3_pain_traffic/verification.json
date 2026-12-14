@@ -1,0 +1,10 @@
+{
+  "trials_verified": 43,
+  "original_sha256_verified": true,
+  "original_identity_and_fsr_preserved": true,
+  "features_recomputed_from_raw": true,
+  "rotation_recomputed_from_raw": true,
+  "prior_example_rotation_and_features_match": true,
+  "app_scaler_verified": true,
+  "accuracy_measured": false
+}
