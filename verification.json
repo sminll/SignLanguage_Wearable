@@ -1,0 +1,10 @@
+{
+  "trials_verified": 482,
+  "source_files_hash_verified": 368,
+  "raw_and_two_hand_hashes_verified": true,
+  "real_rows_unchanged": true,
+  "synthetic_sensor_values_zero": true,
+  "synthetic_hand_label_verified": true,
+  "no_esp32": true,
+  "quality_or_model_accuracy_evaluated": false
+}

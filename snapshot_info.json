@@ -1,0 +1,37 @@
+{
+  "source_branch": "training-data-raw",
+  "source_commit": "b041d2506fe339dd12f44ab29428e3e4d56bed6d",
+  "only_XIAO": true,
+  "identity_policy": "Equal numeric subject IDs treated as the same person, per user instruction.",
+  "total_trials": 482,
+  "counts": [
+    {
+      "label": "교통사고",
+      "actual_hands": "left+right",
+      "synthetic_hand": "-",
+      "trials": 359
+    },
+    {
+      "label": "머리",
+      "actual_hands": "left",
+      "synthetic_hand": "right",
+      "trials": 60
+    },
+    {
+      "label": "아프다",
+      "actual_hands": "left",
+      "synthetic_hand": "right",
+      "trials": 60
+    },
+    {
+      "label": "아프다",
+      "actual_hands": "left+right",
+      "synthetic_hand": "-",
+      "trials": 3
+    }
+  ],
+  "esp32_included": false,
+  "preprocessing_performed": false,
+  "synthetic_row_flag": "synthetic_hand",
+  "synthetic_time_policy": "Copied from real-hand row only as a template, not an actual clock or synchronized sample."
+}
