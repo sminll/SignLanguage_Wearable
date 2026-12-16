@@ -1,10 +1,10 @@
 {
-  "trials_verified": 3,
-  "original_sha256_verified": true,
-  "original_identity_and_fsr_preserved": true,
-  "features_recomputed_from_raw": true,
-  "rotation_recomputed_from_raw": true,
-  "prior_example_rotation_and_features_match": true,
-  "app_scaler_verified": true,
-  "accuracy_measured": false
+  "trials_verified": 482,
+  "source_files_hash_verified": 368,
+  "raw_and_two_hand_hashes_verified": true,
+  "real_rows_unchanged": true,
+  "synthetic_sensor_values_zero": true,
+  "synthetic_hand_label_verified": true,
+  "no_esp32": true,
+  "quality_or_model_accuracy_evaluated": false
 }

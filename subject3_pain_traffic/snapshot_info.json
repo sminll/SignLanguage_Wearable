@@ -1,17 +1,37 @@
 {
   "source_branch": "training-data-raw",
   "source_commit": "b041d2506fe339dd12f44ab29428e3e4d56bed6d",
-  "person": "subject3",
-  "signs": [
-    "아프다"
+  "only_XIAO": true,
+  "identity_policy": "Equal numeric subject IDs treated as the same person, per user instruction.",
+  "total_trials": 482,
+  "counts": [
+    {
+      "label": "교통사고",
+      "actual_hands": "left+right",
+      "synthetic_hand": "-",
+      "trials": 359
+    },
+    {
+      "label": "머리",
+      "actual_hands": "left",
+      "synthetic_hand": "right",
+      "trials": 60
+    },
+    {
+      "label": "아프다",
+      "actual_hands": "left",
+      "synthetic_hand": "right",
+      "trials": 60
+    },
+    {
+      "label": "아프다",
+      "actual_hands": "left+right",
+      "synthetic_hand": "-",
+      "trials": 3
+    }
   ],
-  "counts": {
-    "아프다": 3
-  },
-  "processed_trials": 3,
-  "rejected": [],
-  "feature_count": 532,
-  "feature_code_sha256": "6d58437cdd5d922b6db7c1f0342fb84d330748e512d7fef6b61378ce2952c15b",
-  "app_scaler_fit_scope": "all 725 training trials; deployment reproduction only; refit inside each fold for evaluation",
-  "accuracy_measured": false
+  "esp32_included": false,
+  "preprocessing_performed": false,
+  "synthetic_row_flag": "synthetic_hand",
+  "synthetic_time_policy": "Copied from real-hand row only as a template, not an actual clock or synchronized sample."
 }
